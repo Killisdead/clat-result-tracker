@@ -163,6 +163,38 @@
     "http://www.edchemy.com|Powered by": {
       "title": "Powered by",
       "first_seen": "2026-12-17T16:55:26"
+    },
+    "|Under Graduate": {
+      "title": "Under Graduate",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "https://consortiumofnlus.ac.in/clat-2027/ug-instructions.html|General Instructions": {
+      "title": "General Instructions",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "|Post Graduate": {
+      "title": "Post Graduate",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "https://consortiumofnlus.ac.in/clat-2027/pg-instructions.html|General Instructions": {
+      "title": "General Instructions",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "https://consortiumofnlus.ac.in/clat-2027/affiliates.html|Affiliates": {
+      "title": "Affiliates",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "https://consortiumofnlus.ac.in/clat-2027/help-desk.html|Help Desk": {
+      "title": "Help Desk",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "https://consortiumofnlus.ac.in/clat-2027/FAQs.html|FAQs": {
+      "title": "FAQs",
+      "first_seen": "2026-12-17T17:24:15"
+    },
+    "https://consortiumofnlus.ac.in/clat-2027/notifications/Test-Day-Instructions.pdf|Test Day Instructions": {
+      "title": "Test Day Instructions",
+      "first_seen": "2026-12-17T17:24:15"
     }
   },
   "fails": 0,
