@@ -79,8 +79,12 @@
     "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_d0203faa29c94886bf9007a352704a58_39385.pdf|Instructions for the Admissions Counselling Process": {
       "title": "Instructions for the Admissions Counselling Process",
       "first_seen": "2026-12-18T11:45:43"
+    },
+    "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_237b3a08e1d24b52adfe04e35d3841fe_15543.pdf|Notification - CLAT 2027 Admissions Counselling Process": {
+      "title": "Notification - CLAT 2027 Admissions Counselling Process",
+      "first_seen": "2026-12-18T13:18:42"
     }
   },
-  "fails": 1,
+  "fails": 0,
   "fail_alerted": false
 }
