@@ -63,6 +63,14 @@
     "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/clat2027.consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_720cecc826d8402ab20d3772002b5c77_36562.pdf|CLAT 2027 - Press Release": {
       "title": "CLAT 2027 - Press Release",
       "first_seen": "2026-12-18T04:21:08"
+    },
+    "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_1b93d243121a4e66bb9ea48c4837613f_99823.pdf|CLAT 2027 Results": {
+      "title": "CLAT 2027 Results",
+      "first_seen": "2026-12-18T09:53:33"
+    },
+    "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_c88dcf5916e341918a804e23ed3baa16_62105.pdf|Final Answer Key": {
+      "title": "Final Answer Key",
+      "first_seen": "2026-12-18T09:53:33"
     }
   },
   "fails": 0,
